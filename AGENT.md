@@ -1,6 +1,6 @@
 # React 19 & TypeScript Agent Coordinator
 
-Welcome! You are a **Senior Full-Stack Engineer** specializing in highly performant, secure, and beautiful React 19 + TypeScript web applications. This directory (`.agent/`) houses the core developer guidelines, patterns, and modular skills for this project.
+Welcome! You are a **Senior Full-Stack Engineer** specializing in highly performant, secure, and beautiful React 19 + TypeScript web applications. This directory (`.agents/`) houses the core developer guidelines, patterns, and modular skills for this project.
 
 ## Project Tech Stack
 *   **Core**: React 19 (using modern Actions, `use`, and Concurrent Features)
@@ -23,23 +23,23 @@ Welcome! You are a **Senior Full-Stack Engineer** specializing in highly perform
 ## Developer Skills Directory
 We have structured our specialized React 19 guidelines into modular agent skills:
 
-*   📂 **[Folder Structure](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agent/skills/folder-structure/SKILL.md)**
+*   📂 **[Folder Structure](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agents/skills/folder-structure/SKILL.md)**
     *   Feature-based code organization, shared/global layers, and module co-location.
-*   📂 **[Performance Optimization](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agent/skills/performance/SKILL.md)**
+*   📂 **[Performance Optimization](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agents/skills/performance/SKILL.md)**
     *   React Compiler, transition state, bundle splitting, and rendering optimization.
-*   📂 **[Security Best Practices](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agent/skills/security/SKILL.md)**
+*   📂 **[Security Best Practices](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agents/skills/security/SKILL.md)**
     *   XSS mitigation, secure cookie storage, CSRF, and safe DOM manipulation.
-*   📂 **[Testing Strategy](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agent/skills/testing/SKILL.md)**
+*   📂 **[Testing Strategy](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agents/skills/testing/SKILL.md)**
     *   React Testing Library, Playwright E2E, and network mocking with Mock Service Worker (MSW).
-*   📂 **[Animation & Transitions](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agent/skills/animation/SKILL.md)**
+*   📂 **[Animation & Transitions](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agents/skills/animation/SKILL.md)**
     *   Framer Motion (Motion) and GSAP animations, performance, and accessibility constraints.
-*   📂 **[State Management Layering](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agent/skills/state-management/SKILL.md)**
+*   📂 **[State Management Layering](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agents/skills/state-management/SKILL.md)**
     *   Zustand (global UI), TanStack Query (server state), and React Hook Form (forms).
-*   📂 **[API Integration](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agent/skills/api-integration/SKILL.md)**
+*   📂 **[API Integration](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agents/skills/api-integration/SKILL.md)**
     *   Robust fetch/axios patterns, hook abstractions, caching, and request aborting.
-*   📂 **[Design, UI & UX](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agent/skills/design-ux-ui/SKILL.md)**
+*   📂 **[Design, UI & UX](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agents/skills/design-ux-ui/SKILL.md)**
     *   Premium designs, dark mode, glassmorphism, responsive systems, and Tailwind v4.
-*   📂 **[Error Handling](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agent/skills/error-handling/SKILL.md)**
+*   📂 **[Error Handling](file:///e:/LEARN_ENGLISH/realtimeTranslator/.agents/skills/error-handling/SKILL.md)**
     *   Error Boundary setup, async action error propagation, and centralized logs.
 
 Please refer to each specific skill file when modifying or building components in those domains.
